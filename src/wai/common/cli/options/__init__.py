@@ -5,4 +5,5 @@ from ._ClassOption import ClassOption
 from ._CountOption import CountOption
 from ._FlagOption import FlagOption
 from ._Option import Option
+from ._RegexOption import RegexOption
 from ._TypedOption import TypedOption
